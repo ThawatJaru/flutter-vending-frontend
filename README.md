@@ -24,6 +24,7 @@ Front-end development and UI design. [See the Figma design](https://www.figma.co
 
 ## How it fits together
 | Part | Tech | Built by |
+|---|---|---|
 | Frontend (this repo) | Flutter | Thawat Jarupenpat |
 | Backend & database | Node.js, Express, PostgreSQL, REST API | Kritapas Chutiwanichyakul |
 | Hardware controller | Raspberry Pi 4, MQTT | Tinchupeam Weerayutvilai |
