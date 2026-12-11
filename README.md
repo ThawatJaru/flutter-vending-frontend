@@ -1,16 +1,33 @@
-# Plant Vending Machine - Flutter Frontend
-This repository contains the Flutter-based frontend for a plant-selecting vending machine. The application provides a user-friendly interface for browsing and selecting plants, which integrates with the hardware component and a database backend to deliver a seamless vending experience.
+# Automatic Plant Shop – Frontend
 
-# Features
-- Intuitive Plant Selection
-- Real-Time Interaction
-- Database-Driven Catalog
+The customer and staff interface for **Automatic Plant Shop**, a movable plant vending machine
+built as a senior project at KMITL (Software Engineering, 2022). The machine can be placed
+anywhere, so people outside Bangkok can buy plants and learn how to care for them.
 
-# Architecture Overview
-- Flutter Frontend (this repository)
-- Hardware Component
-- Database Backend
+> **Note:** This repo holds only the frontend. The backend and hardware controller are
+> separate, so the app won't run fully on its own.
 
-**Note: This repository only contains the frontend Flutter code. So it might not work completely **
+## My role
+Front-end development and UI design. [See the Figma design](https://www.figma.com/design/ZHPLP8AvMk2GZoIJEW9vYx/Automated_Plant_Shop-First-Design?node-id=0-1)
 
-[Vsiit my Figma Design for this project](https://www.figma.com/design/ZHPLP8AvMk2GZoIJEW9vYx/Automated_Plant_Shop-First-Design?node-id=0-1&node-type=canvas&t=xmQsUKv2l0M9C0Z2-0)
+## Features
+**Customer screens**
+- Browse available plants with photos and prices
+- Plant details and care instructions (watering, light, etc.)
+- QR payment, then the plant's slot unlocks for pickup
+
+**Staff screens**
+- Machine management (choose and set up machines and locations)
+- Plant type management (add, edit, remove plant types)
+- Plant management (track each plant's status, e.g. ready, sold)
+- Plant insertion into machine slots
+
+## How it fits together
+| Part | Tech | Built by |
+| Frontend (this repo) | Flutter | Thawat Jarupenpat |
+| Backend & database | Node.js, Express, PostgreSQL, REST API | Kritapas Chutiwanichyakul |
+| Hardware controller | Raspberry Pi 4, MQTT | Tinchupeam Weerayutvilai |
+
+## Reference & Contents
+[https://drive.google.com/drive/folders/1F4CU49RHVSxzposyDtufEMdz5rqNrJQA?usp=sharing
+](url)
