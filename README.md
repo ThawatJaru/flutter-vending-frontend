@@ -28,6 +28,7 @@ Front-end development and UI design. [See the Figma design](https://www.figma.co
 | Backend & database | Node.js, Express, PostgreSQL, REST API | Kritapas Chutiwanichyakul |
 | Hardware controller | Raspberry Pi 4, MQTT | Tinchupeam Weerayutvilai |
 
-## Reference & Contents
-[https://drive.google.com/drive/folders/1F4CU49RHVSxzposyDtufEMdz5rqNrJQA?usp=sharing
-](url)
+## Reference & Papers
+Read the full project report, with the system design, database, state diagrams,
+hardware and results: [Automatic Plant Shop – Final Report](https://drive.google.com/drive/folders/1F4CU49RHVSxzposyDtufEMdz5rqNrJQA?usp=sharing)
+
